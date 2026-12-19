@@ -15,8 +15,8 @@ class Homepage extends React.Component {
                 icon: "./images/githublogo.png"
             },
             {
-                title: "aishwaryaramanathan",
-                link: "https://www.linkedin.com/in/aishwaryaramanathan/",
+                title: "aishwaryawolfe",
+                link: "https://www.linkedin.com/in/aishwaryawolfe/",
                 icon: "./images/linkedinlogo.png"
             },
             {
@@ -24,18 +24,13 @@ class Homepage extends React.Component {
                 link: "mailto:cutieice@gmail.com",
                 icon: "./images/mail.png"
             },
-            {
-                title: "aishr@techie.com",
-                link: "mailto:aishr@techie.com",
-                icon: "./images/mail.png"
-            }
         ]
     }
     
     render() {
         return (
             <div className="homepage">
-                <h1>Aishwarya Ramanathan</h1>
+                <h1>Aishwarya Wolfe</h1>
                 <ul className="home-list">
                      <li>Technical Solutions Engineer</li>
                 </ul>
